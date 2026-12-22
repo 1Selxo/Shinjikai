@@ -1,5 +1,5 @@
 {
-  "high_water_mark": 85022,
+  "high_water_mark": 85026,
   "known_missing_ids": [
     24,
     36,
@@ -4876,7 +4876,7 @@
     78076,
     78077
   ],
-  "last_successful_check": "2026-12-21T05:41:09.661968+00:00",
+  "last_successful_check": "2026-12-22T06:45:36.006686+00:00",
   "pending_retry_ids": [],
   "version": 1
 }
